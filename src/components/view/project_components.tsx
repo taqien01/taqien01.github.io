@@ -17,7 +17,7 @@ export default function ProjectComponent(){
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {projects.map((project, index) => (
             <Card key={index} className="overflow-hidden hover:shadow-lg transition-shadow">
-              <div className="relative">
+              <div className="relative pt-2">
                 <Image
                   src={project.image || "/placeholder.svg"}
                   alt={project.title}
