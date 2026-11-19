@@ -4,6 +4,7 @@ import ProjectComponent from "@/components/view/project_components"
 import { SiteFooter } from "@/components/view/site-footer"
 import { SiteHeader } from "@/components/view/site-header"
 import { Stack } from "@/components/view/stack"
+import { WebAppsSection } from "@/components/view/web-apps-section"
 
 export default function Home() {
   return (
@@ -12,6 +13,7 @@ export default function Home() {
       <main>
         <Hero />
         <ProjectComponent />
+        <WebAppsSection />
         <Stack />
         <Contact />
       </main>
