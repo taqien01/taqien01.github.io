@@ -1,3 +1,5 @@
+import Link from "next/link"
+
 import { profile } from "@/lib/profile_data"
 
 export function SiteFooter() {
@@ -7,7 +9,15 @@ export function SiteFooter() {
         <p className="meta">
           {profile.name} · {profile.role} · {profile.location}
         </p>
-        <p className="meta">Built with Next.js and Tailwind CSS</p>
+        <div className="flex items-center gap-4">
+          <Link
+            href="/privacy"
+            className="meta transition-colors hover:text-foreground"
+          >
+            Privacy Policy
+          </Link>
+          <p className="meta">Built with Next.js and Tailwind CSS</p>
+        </div>
       </div>
     </footer>
   )

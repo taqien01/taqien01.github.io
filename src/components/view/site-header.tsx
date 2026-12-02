@@ -5,10 +5,10 @@ import { ThemeToggle } from "@/components/view/theme-toggle"
 import { profile } from "@/lib/profile_data"
 
 const sections = [
-  { href: "#work", label: "Work" },
-  { href: "#deployments", label: "Web Apps" },
-  { href: "#stack", label: "Stack" },
-  { href: "#contact", label: "Contact" },
+  { href: "/#work", label: "Work" },
+  { href: "/#deployments", label: "Web Apps" },
+  { href: "/#stack", label: "Stack" },
+  { href: "/#contact", label: "Contact" },
 ]
 
 export function SiteHeader() {
