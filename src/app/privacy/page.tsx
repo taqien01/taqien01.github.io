@@ -7,9 +7,9 @@ import { SiteHeader } from "@/components/view/site-header"
 import { profile } from "@/lib/profile_data"
 
 export const metadata: Metadata = {
-  title: "Privacy Policy — WebUSB Cloud Print Interceptor",
+  title: "Privacy Policy — Zebra Remote Print",
   description:
-    "Privacy policy for the WebUSB Cloud Print Interceptor Chrome extension and WebUSB Cloud Print Gateway web application.",
+    "Privacy policy for the Zebra Remote Print Chrome extension and its web print gateway.",
 }
 
 const dataSummary = [
@@ -71,7 +71,7 @@ export default function PrivacyPolicyPage() {
 
           <header className="mt-8 border-b border-border pb-8">
             <p className="meta">
-              Chrome Extension &amp; Web Gateway · Last updated December 2, 2026
+              Chrome Extension &amp; Web Gateway · Last updated December 8, 2026
             </p>
             <h1 className="mt-3 font-display text-3xl font-semibold tracking-tight sm:text-4xl">
               Privacy Policy
@@ -79,11 +79,11 @@ export default function PrivacyPolicyPage() {
             <p className="mt-3 max-w-2xl text-[15px] leading-relaxed text-muted-foreground">
               This policy explains how{" "}
               <strong className="font-medium text-foreground">
-                WebUSB Cloud Print Interceptor
+                Zebra Remote Print
               </strong>{" "}
               (Chrome Extension) and{" "}
               <strong className="font-medium text-foreground">
-                WebUSB Cloud Print Gateway
+                Zebra Remote Print Gateway
               </strong>{" "}
               (
               <a
@@ -105,7 +105,7 @@ export default function PrivacyPolicyPage() {
                 1. Summary of Data Handling
               </h2>
               <p className="text-sm leading-relaxed text-muted-foreground">
-                WebUSB Cloud Print Interceptor is a bring-your-own-backend tool.
+                Zebra Remote Print is a bring-your-own-backend tool.
                 Extension settings stay on your device, and authentication or
                 print relay data is transmitted exclusively to the Firebase
                 project that you configure in Settings.
